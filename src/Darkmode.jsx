@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-
 function Darkmode() {
   const [dark, setDark] = useState(false);
 
@@ -10,7 +9,6 @@ function Darkmode() {
       document.documentElement.classList.remove("dark");
     }
   }, [dark]);
-
   return (
     <button
       onClick={() => setDark(!dark)}
@@ -19,5 +17,4 @@ function Darkmode() {
     </button>
   );
 }
-
 export default Darkmode;

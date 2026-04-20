@@ -5,11 +5,13 @@ import Darkmode from './Darkmode';
 function App() {
   const [task, setTask] = useState("");
   const [tasks, setTasks] = useState([]);
+  const [Store,setstore] = useState([]);
+
 
   const addTask = () => {
     if (task.trim() === "") return;
     setTasks(prev => [...prev, task]);
-    setTask("");
+    setTask(""); 
   };
   
   const deletTask = (indexToDelet) => {
@@ -17,6 +19,9 @@ function App() {
     console.log(tasks);
   }
 
+  const store=()=>{
+
+  }
   return (
     <div className="
       min-h-screen 
